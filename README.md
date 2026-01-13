@@ -74,12 +74,16 @@ This project demonstrates:
 ```bash
 git clone https://github.com/your-username/tensorflow-fundamentals.git
 cd tensorflow-fundamentals
- 
-2. **Install dependencies**:
-pip install tensorflow numpy matplotlib
+```
 
+2. **Install dependencies**:
+``` bash
+pip install tensorflow numpy matplotlib
+```
 3. **Run the demo script:**:
+``` bash
 python intro-to-tensorflow.py
+```
 - You will see examples of constants, variables, tensor operations, broadcasting, matrix multiplication, gradients, and forward propagation with different activation functions.
 
 ## Learning Outcomes
